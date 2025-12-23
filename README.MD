@@ -57,7 +57,7 @@
 
 ### 🤝 Connect with me
 <p align="left">
-<a href="https://www.linkedin.com/in/mohit-chaudhary-32bb72337/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="mohit chaudhary" height="30" width="40" /></a>
+<a href="linkedin.com/in/mohit-chaudhary-32bb72337/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="mohit chaudhary" height="30" width="40" /></a>
 <a href="https://www.instagram.com/mohit_s_dangoriya/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="mohit s. dangoriya" height="30" width="40" /></a>
 </p>
 
