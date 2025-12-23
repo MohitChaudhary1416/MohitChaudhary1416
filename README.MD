@@ -2,7 +2,7 @@
 
 
 <p align="center">
-  <a href="www.linkedin.com/in/mohit-chaudhary-32bb72337">
+  <a href="https://www.linkedin.com/in/mohit-chaudhary-32bb72337/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:mohitchaudhary0514@gmail.com">
